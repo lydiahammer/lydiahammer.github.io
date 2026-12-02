@@ -4,3 +4,6 @@
 /_site/*.js
 /_site/*.css
 .Rproj.user
+
+/.quarto/
+**/*.quarto_ipynb

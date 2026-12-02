@@ -6,7 +6,7 @@ title: Lydia Hammer's CV
 Student, Accountant, Business Analyst.
 
 <div id="webaddress">
-<a href="lydnsutton@gmail.com">lydnsutton@gmail.com</a>
+<a href="lydiashammer@gmail.com">lydiashammer@gmail.com</a>
 | <a href="https://www.linkedin.com/in/lydiahammer-/">My LinkedIn</a>
 <!-- | <a href="https://lydiahammer.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
 | <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
@@ -52,6 +52,12 @@ Bronze & Silver Career Success Certification, BYU-Idaho
 
 
 ## Projects
+
+`2026`
+Christian Clothing business - for an Applied AI in Business Course using multiple LLMs, resutling in a fully functional website with a competent AI customer service agent.
+
+`2026` 
+Break-Even Analysis - built a dynamic financial model to determine break-even thresholds across multiple project types, providing management with data-driven pricing insights
 
 `2025`
 Webinar Attendance Analysis - consulting project done with R and Excel for a small business
