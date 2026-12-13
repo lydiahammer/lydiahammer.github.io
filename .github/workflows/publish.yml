@@ -43,6 +43,12 @@ jobs:
              any::tidyverse
              any::knitr
              any::DT
+             any::leaflet
+             any::ggplot2
+             any::dplyr
+             any::scales
+             any::readr
+             any::stringr
 
       - name: Render resume.qmd to PDF
         run: quarto render resume.qmd --to pdf
