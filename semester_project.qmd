@@ -44,7 +44,7 @@ dir.create(download_dir, showWarnings = FALSE)
 
 zip_path <- file.path(download_dir, "field_of_study.zip")
 
-download.file(field_url, zip_path, mode = "wb", quiet = TRUE)
+download.file(field_url, zip_path, mode = "wb", method = "libcurl", quiet = FALSE)
 
 unzip(zip_path, exdir = download_dir)
 
